@@ -172,3 +172,43 @@ export const ProfileIcon = ({
     />
   </Svg>
 );
+interface NotificationIconProps {
+  width?: number;
+  height?: number;
+  iconColor?: string;
+  backgroundColor?: string;
+}
+
+export const NotificationIcon = ({
+  width = 20,
+  height = 20,
+  iconColor = '#FFFFFF',
+  backgroundColor = 'transparent',
+}: NotificationIconProps) => (
+  <Svg
+    width={width}
+    height={height}
+    viewBox="0 0 20 20"
+    fill="none"
+  >
+    {backgroundColor !== 'transparent' && (
+      <Rect width={20} height={20} fill={backgroundColor} />
+    )}
+
+    <Path
+      d="M5 6.66666C5 5.34058 5.52678 4.06881 6.46447 3.13113C7.40215 2.19345 8.67392 1.66666 10 1.66666C11.3261 1.66666 12.5979 2.19345 13.5355 3.13113C14.4732 4.06881 15 5.34058 15 6.66666C15 12.5 17.5 14.1667 17.5 14.1667H2.5C2.5 14.1667 5 12.5 5 6.66666Z"
+      stroke={iconColor}
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+
+    <Path
+      d="M8.5835 17.5C8.72298 17.7537 8.92804 17.9653 9.17724 18.1127C9.42644 18.26 9.71065 18.3378 10.0002 18.3378C10.2897 18.3378 10.5739 18.26 10.8231 18.1127C11.0723 17.9653 11.2773 17.7537 11.4168 17.5"
+      stroke={iconColor}
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);

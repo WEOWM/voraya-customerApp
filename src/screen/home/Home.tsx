@@ -1,12 +1,38 @@
-import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
+import { StyleSheet, Text, View } from 'react-native'
+
 import { Colors } from '../../contants/Color'
+import { dgl } from '../../utils/Responsive'
+import AppText from '../../components/text/AppText'
+import SafeArea from '../../components/safeArea/SafeArea'
+import Round from '../../components/round/Round'
+import { NotificationIcon } from '../../asset/svg/Svg'
 
 const Home = () => {
   return (
-    <View style={styles.layout}>
-      <Text style={{color: "white"}}>Home</Text>
-    </View>
+    <SafeArea>
+      <View style={styles.layout}>
+        {/* header */}
+        <View style={styles.header}>
+
+          <View style={{ paddingTop: dgl * 0.01 }}>
+            <AppText>Good Morning</AppText>
+            <AppText>Basim</AppText>
+          </View>
+
+          <View style={{ paddingTop: dgl * 0.01 }}>
+            <Round >
+              <NotificationIcon />
+              <View style={styles.barge} />
+            </Round>
+          </View>
+
+        </View>
+      </View>
+      <View style={styles.bottomLayout}>
+
+      </View>
+    </SafeArea>
   )
 }
 
@@ -15,9 +41,27 @@ export default Home
 const styles = StyleSheet.create({
   layout: {
     flex: 1,
-    backgroundColor: Colors.primary,
-    justifyContent:"center",
-    alignItems: 'center',
-    
+    paddingHorizontal: dgl * 0.013,
+    paddingTop: dgl * 0.01
+  },
+  bottomLayout: {
+    flex: 1,
+    borderTopRightRadius: dgl * 0.030,
+    borderTopLeftRadius: dgl * 0.030,
+    backgroundColor: Colors.paleGray
+  },
+  header: {
+    justifyContent: "space-between",
+    flexDirection: "row"
+
+  },
+  barge: {
+    width: dgl * 0.01,
+    height: dgl * 0.01,
+    backgroundColor: "red",
+    borderRadius: dgl * 0.05,
+    position: "absolute",
+    top: dgl * 0.006,
+    left: dgl * 0.024
   }
 })

@@ -12,6 +12,7 @@ import Booking from "../screen/booking/Booking";
 import Chat from "../screen/chat/Chat";
 import More from "../screen/more/More";
 import { Colors } from "../contants/Color";
+import { dgl } from "../utils/Responsive";
 
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator()
