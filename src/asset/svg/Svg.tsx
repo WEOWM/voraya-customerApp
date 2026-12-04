@@ -1,6 +1,8 @@
+
 import React from 'react';
 import Svg, { Rect, Path, Circle } from 'react-native-svg';
 
+// App Icon Props
 interface AppIconProps {
   width?: number;
   height?: number;
@@ -9,25 +11,29 @@ interface AppIconProps {
   accentColor?: string;
 }
 
-const AppIcon = ({
+// Reusable Icon Props
+interface IconProps {
+  width?: number;
+  height?: number;
+  iconColor?: string;
+}
+
+type HomeIconProps = IconProps;
+type CalendarIconProps = IconProps;
+type MessageIconProps = IconProps;
+type GridIconProps = IconProps;
+type ProfileIconProps = IconProps;
+
+// App Icon
+export const AppIcon = ({
   width = 1024,
   height = 1024,
   backgroundColor = '#14213D',
   iconColor = '#F5F3EE',
   accentColor = '#1E4D40',
 }: AppIconProps) => (
-  <Svg
-    width={width}
-    height={height}
-    viewBox="0 0 1024 1024"
-    fill="none"
-  >
-    <Rect
-      width={1024}
-      height={1024}
-      fill={backgroundColor}
-    />
-
+  <Svg width={width} height={height} viewBox="0 0 1024 1024" fill="none">
+    <Rect width={1024} height={1024} fill={backgroundColor} />
     <Path
       d="M298.667 362.667L512 704L725.333 362.667"
       stroke={iconColor}
@@ -36,14 +42,133 @@ const AppIcon = ({
       strokeLinejoin="round"
       fill="none"
     />
+    <Circle cx={746.667} cy={298.667} r={53.3333} fill={accentColor} />
+  </Svg>
+);
 
-    <Circle
-      cx={746.667}
-      cy={298.667}
-      r={53.3333}
-      fill={accentColor}
+// Home Icon
+export const HomeIcon = ({
+  width = 22,
+  height = 22,
+  iconColor = '#FFC107',
+}: HomeIconProps) => (
+  <Svg width={width} height={height} viewBox="0 0 22 22" fill="none">
+    <Path
+      d="M2.75 9.625L11 2.75L19.25 9.625V19.25H2.75V9.625Z"
+      stroke={iconColor}
+      strokeWidth={1.74167}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path
+      d="M8.25 19.25V12.8333H13.75V19.25"
+      stroke={iconColor}
+      strokeWidth={1.74167}
+      strokeLinecap="round"
+      strokeLinejoin="round"
     />
   </Svg>
 );
 
-export default AppIcon;
+// Calendar Icon
+export const CalendarIcon = ({
+  width = 19,
+  height = 20,
+  iconColor = '#9FB0D4',
+}: CalendarIconProps) => (
+  <Svg width={width} height={height} viewBox="0 0 19 20" fill="none">
+    <Path
+      d="M2.65853 2.65839H15.4919C16.5044 2.65839 17.3252 3.4792 17.3252 4.49172V17.3251C17.3252 18.3376 16.5044 19.1584 15.4919 19.1584H2.65853C1.64601 19.1584 0.825195 18.3376 0.825195 17.3251V4.49172C0.825195 3.4792 1.64601 2.65839 2.65853 2.65839Z"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path
+      d="M12.7419 0.825012V4.49168M5.40853 0.825012V4.49168M0.825195 8.15835H17.3252"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);
+
+// Message Icon
+export const MessageIcon = ({
+  width = 19,
+  height = 19,
+  iconColor = '#9FB0D4',
+}: MessageIconProps) => (
+  <Svg width={width} height={height} viewBox="0 0 19 19" fill="none">
+    <Path
+      d="M17.3252 11.825C17.3252 12.3112 17.132 12.7776 16.7882 13.1214C16.4444 13.4652 15.9781 13.6583 15.4919 13.6583H4.49186L0.825195 17.325V2.65835C0.825195 2.17212 1.01835 1.7058 1.36217 1.36198C1.70598 1.01817 2.1723 0.825012 2.65853 0.825012H15.4919C15.9781 0.825012 16.4444 1.01817 16.7882 1.36198C17.132 1.7058 17.3252 2.17212 17.3252 2.65835V11.825Z"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);
+
+// Grid Icon
+export const GridIcon = ({
+  width = 19,
+  height = 19,
+  iconColor = '#9FB0D4',
+}: GridIconProps) => (
+  <Svg width={width} height={height} viewBox="0 0 19 19" fill="none">
+    <Path
+      d="M2.2002 0.825012H5.86686C6.62625 0.825012 7.24186 1.44062 7.24186 2.20001V5.86668C7.24186 6.62607 6.62625 7.24168 5.86686 7.24168H2.2002C1.4408 7.24168 0.825195 6.62607 0.825195 5.86668V2.20001C0.825195 1.44062 1.4408 0.825012 2.2002 0.825012Z"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path
+      d="M12.2837 0.825012H15.9504C16.7097 0.825012 17.3254 1.44062 17.3254 2.20001V5.86668C17.3254 6.62607 16.7097 7.24168 15.9504 7.24168H12.2837C11.5243 7.24168 10.9087 6.62607 10.9087 5.86668V2.20001C10.9087 1.44062 11.5243 0.825012 12.2837 0.825012Z"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path
+      d="M2.2002 10.9083H5.86686C6.62625 10.9083 7.24186 11.5239 7.24186 12.2833V15.95C7.24186 16.7094 6.62625 17.325 5.86686 17.325H2.2002C1.4408 17.325 0.825195 16.7094 0.825195 15.95V12.2833C0.825195 11.5239 1.4408 10.9083 2.2002 10.9083Z"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path
+      d="M12.2837 10.9083H15.9504C16.7097 10.9083 17.3254 11.5239 17.3254 12.2833V15.95C17.3254 16.7094 16.7097 17.325 15.9504 17.325H12.2837C11.5243 17.325 10.9087 16.7094 10.9087 15.95V12.2833C10.9087 11.5239 11.5243 10.9083 12.2837 10.9083Z"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);
+
+// Profile Icon
+export const ProfileIcon = ({
+  width = 17,
+  height = 18,
+  iconColor = '#9FB0D4',
+}: ProfileIconProps) => (
+  <Svg width={width} height={height} viewBox="0 0 17 18" fill="none">
+    <Path
+      d="M11.8255 4.49168C11.8255 6.51672 10.1839 8.15835 8.15885 8.15835C6.13381 8.15835 4.49219 6.51672 4.49219 4.49168C4.49219 2.46663 6.13381 0.825012 8.15885 0.825012C10.1839 0.825012 11.8255 2.46663 11.8255 4.49168Z"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path
+      d="M0.825195 16.4083C0.825195 14.4634 1.59781 12.5982 2.97308 11.2229C4.34835 9.84763 6.21361 9.07501 8.15853 9.07501C10.1034 9.07501 11.9687 9.84763 13.344 11.2229C14.7192 12.5982 15.4919 14.4634 15.4919 16.4083"
+      stroke={iconColor}
+      strokeWidth={1.65}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);

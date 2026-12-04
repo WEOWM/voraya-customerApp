@@ -5,7 +5,7 @@ import { Colors } from '../../contants/Color'
 const Home = () => {
   return (
     <View style={styles.layout}>
-      <Text>Home</Text>
+      <Text style={{color: "white"}}>Home</Text>
     </View>
   )
 }
@@ -15,6 +15,9 @@ export default Home
 const styles = StyleSheet.create({
   layout: {
     flex: 1,
-    backgroundColor: Colors.primary
+    backgroundColor: Colors.primary,
+    justifyContent:"center",
+    alignItems: 'center',
+    
   }
 })
