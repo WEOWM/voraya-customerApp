@@ -1,6 +1,6 @@
 import { StyleSheet, View } from 'react-native'
 import React, { useEffect } from 'react'
-import AppIcon from '../../asset/svg/Svg'
+import { AppIcon } from '../../asset/svg/Svg'
 import { Colors } from '../../contants/Color'
 
 const Splash = ({ navigation }: any) => {
