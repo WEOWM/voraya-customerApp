@@ -5,18 +5,20 @@ import { StyleSheet } from "react-native";
 
 
 import { CalendarIcon, GridIcon, HomeIcon, MessageIcon, ProfileIcon } from "../asset/svg/Svg";
+import { Colors } from "../contants/Color";
+import { wp } from "../utils/Responsive";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Fonts } from "../asset/fonts";
+
+
+import SignUp from "../screen/auth/SignUp";
+import Login from "../screen/auth/Login";
 import Home from "../screen/home/Home";
 import Splash from "../screen/splash/Splash";
 import Profile from "../screen/profile/Profile";
 import Booking from "../screen/booking/Booking";
 import Chat from "../screen/chat/Chat";
 import More from "../screen/more/More";
-import { Colors } from "../contants/Color";
-import { dgl, wp } from "../utils/Responsive";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { Fonts } from "../asset/fonts";
-import SignUp from "../screen/auth/SignUp";
-import Login from "../screen/auth/Login";
 
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator()
