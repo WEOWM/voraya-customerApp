@@ -1,18 +1,16 @@
-import { StyleProp, StyleSheet, TextInput, TextInputProps, TextStyle } from 'react-native'
-import React from 'react'
-import { dgl } from '../../utils/Responsive'
-import { Colors } from '../../contants/Color'
+import React, { useState } from 'react'
+import { StyleSheet, TextInput, TextInputProps } from 'react-native'
 import { Fonts } from '../../asset/fonts'
 
-interface TextInputBoxProps extends TextInputProps {
-  style?: StyleProp<TextStyle>
-}
+const TextInputBox = ({ style, onFocus, onBlur, ...rest }: TextInputProps) => {
+  const [focused, setFocused] = useState(false)
 
-const TextInputBox = ({ style, ...rest }: TextInputBoxProps) => {
   return (
     <TextInput
-  
-      style={[styles.container, style]}
+      placeholderTextColor="#9AA4B8"
+      style={[styles.container, focused && styles.focused, style]}
+      onFocus={e => { setFocused(true); onFocus?.(e) }}
+      onBlur={e => { setFocused(false); onBlur?.(e) }}
       {...rest}
     />
   )
@@ -22,13 +20,18 @@ export default TextInputBox
 
 const styles = StyleSheet.create({
   container: {
-    paddingVertical: dgl * 0.02,
-    paddingHorizontal: dgl * 0.02,
+    height: 50,
+    paddingHorizontal: 16,
+    paddingVertical: 0,
     borderWidth: 1,
-    borderColor: Colors.yellow,
-    borderRadius: dgl * 0.018,
+    borderColor: '#DDE3EF',
+    borderRadius: 14,
+    backgroundColor: '#FFFFFF',
     fontFamily: Fonts.InterRegular,
     fontSize: 14,
-    color: Colors.white
+    color: '#14213D',
+  },
+  focused: {
+    borderColor: '#FFC107',
   },
 })

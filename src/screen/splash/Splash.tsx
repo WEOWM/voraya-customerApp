@@ -6,7 +6,7 @@ import { Colors } from '../../contants/Color'
 const Splash = ({ navigation }: any) => {
   useEffect(() => {
     const timer = setTimeout(() => {
-      navigation.replace('Home')
+      navigation.replace('signup')
     }, 3000)
 
     return () => clearTimeout(timer)

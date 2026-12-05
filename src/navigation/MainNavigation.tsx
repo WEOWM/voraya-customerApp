@@ -15,6 +15,8 @@ import { Colors } from "../contants/Color";
 import { dgl, wp } from "../utils/Responsive";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Fonts } from "../asset/fonts";
+import SignUp from "../screen/auth/SignUp";
+import Login from "../screen/auth/Login";
 
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator()
@@ -109,6 +111,8 @@ export default function MainNavigator() {
     return (
         <Stack.Navigator screenOptions={{ headerShown: false, animation: "none", gestureEnabled: true }}>
             <Stack.Screen name="splash" component={Splash} options={{ headerShown: false }} />
+            <Stack.Screen name="signup" component={SignUp} />
+            <Stack.Screen name="login" component={Login} />
             <Stack.Screen name="Home" component={MainTabs} />
         </Stack.Navigator>
     )
