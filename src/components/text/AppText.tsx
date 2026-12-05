@@ -1,19 +1,20 @@
 import { StyleSheet, Text, TextProps, TextStyle } from 'react-native'
 import React from 'react'
+import { Fonts, FontName } from '../../asset/fonts'
 
 type Variant = 'title' | 'subtitle' | 'body' | 'caption'
 
 interface AppTextProps extends TextProps {
     variant?: Variant
     color?: string
-    weight?: TextStyle['fontWeight']
+    font?: FontName
     align?: TextStyle['textAlign']
 }
 
 const AppText = ({
     variant = 'body',
     color = '#FFFFFF',
-    weight,
+    font,
     align,
     style,
     children,
@@ -24,7 +25,7 @@ const AppText = ({
             style={[
                 styles[variant],
                 { color },
-                weight && { fontWeight: weight },
+                font && { fontFamily: Fonts[font] },
                 align && { textAlign: align },
                 style,
             ]}
@@ -38,20 +39,8 @@ const AppText = ({
 export default AppText
 
 const styles = StyleSheet.create({
-    title: {
-        fontSize: 24,
-        fontWeight: '700',
-    },
-    subtitle: {
-        fontSize: 18,
-        fontWeight: '600',
-    },
-    body: {
-        fontSize: 14,
-        fontWeight: '400',
-    },
-    caption: {
-        fontSize: 12,
-        fontWeight: '400',
-    },
+    title: { fontSize: 22, lineHeight: 34, fontFamily: Fonts.InterSemiBold, includeFontPadding: false },
+    subtitle: { fontSize: 13, lineHeight: 16, fontFamily: Fonts.InterRegular, includeFontPadding: false },
+    body: { fontSize: 13, lineHeight: 16, fontFamily: Fonts.InterRegular, includeFontPadding: false },
+    caption: { fontSize: 12, lineHeight: 15, fontFamily: Fonts.InterRegular, includeFontPadding: false },
 })

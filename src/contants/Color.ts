@@ -3,5 +3,7 @@ export const Colors = {
     yellow: '#FFC107',
     lightBlue: '#9FB0D4',
     paleGray: '#F4F5F9',
-    darkBlue: '#1F3357'
+    darkBlue: '#1F3357',
+    secondary: '#2C4478'
+    
 }

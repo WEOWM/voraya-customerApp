@@ -16,10 +16,12 @@ const Round = ({ children, size = 5, color = Colors.darkBlue, style }: RoundProp
       style={[
         styles.round,
       {
-          width: dgl * 0.04,
-          height: dgl * 0.04,
+          width: dgl * 0.044,
+          height: dgl * 0.044,
           borderRadius: (dgl * size) / 2,
           backgroundColor: color,
+          borderColor: Colors.secondary,
+          borderWidth: 2
         },
         style,
       ]}
@@ -35,7 +37,6 @@ const styles = StyleSheet.create({
   round: {
     justifyContent: 'center',
     alignItems: 'center',
-    // borderWidth: dgl * 0.02,
-    // borderColor: '#2C4478'
+
   },
 })

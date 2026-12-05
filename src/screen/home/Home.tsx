@@ -16,8 +16,8 @@ const Home = () => {
         <View style={styles.header}>
 
           <View style={{ paddingTop: dgl * 0.01 }}>
-            <AppText>Good Morning</AppText>
-            <AppText>Basim</AppText>
+          <AppText variant="subtitle" font="InterRegular" color={Colors.lightBlue}>Good morning</AppText>
+            <AppText variant="title" font="InterSemiBold">Anil Raj</AppText>
           </View>
 
           <View style={{ paddingTop: dgl * 0.01 }}>
@@ -56,9 +56,9 @@ const styles = StyleSheet.create({
 
   },
   barge: {
-    width: dgl * 0.01,
-    height: dgl * 0.01,
-    backgroundColor: "red",
+    width: dgl * 0.006,
+    height: dgl * 0.006,
+    backgroundColor: Colors.yellow,
     borderRadius: dgl * 0.05,
     position: "absolute",
     top: dgl * 0.006,
