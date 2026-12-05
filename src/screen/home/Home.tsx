@@ -7,18 +7,20 @@ import AppText from '../../components/text/AppText'
 import SafeArea from '../../components/safeArea/SafeArea'
 import Round from '../../components/round/Round'
 import { NotificationIcon } from '../../asset/svg/Svg'
+import Chiper from '../../components/chiper/Chiper'
+import TextInputBox from '../../components/textinput/TextInputBox'
+import Search from '../../components/search/Search'
 
 
 const Home = () => {
   return (
     <SafeArea>
       <View style={styles.layout}>
-        {/* header */}
         <View style={styles.header}>
 
           <View style={{ paddingTop: dgl * 0.01 }}>
             <AppText variant="subtitle" weight={400} color={Colors.lightBlue}>Good morning</AppText>
-            <AppText variant="title" weight={600} style={{paddingTop: dgl * 0.004}}>Anil Raj</AppText>
+            <AppText variant="title" weight={600} style={{ paddingTop: dgl * 0.004 }}>Anil Raj</AppText>
           </View>
 
           <View style={{ paddingTop: dgl * 0.01 }}>
@@ -27,8 +29,25 @@ const Home = () => {
               <View style={styles.barge} />
             </Round>
           </View>
-
         </View>
+
+        <View style={{paddingTop: dgl * 0.009}}>
+          <Chiper
+            LocationIcon
+            DownIcon
+            onPress={() => { }}>
+            <AppText variant="body" font="InterMedium" style={{ fontSize: 14 }}>
+              Kochi, Kerala
+            </AppText>
+          </Chiper>
+        </View>
+
+        <View style={styles.search}>
+        <Search/>
+        </View>
+
+
+
       </View>
       <View style={styles.bottomLayout}>
 
@@ -64,5 +83,9 @@ const styles = StyleSheet.create({
     position: "absolute",
     top: dgl * 0.006,
     left: dgl * 0.024
+  },
+  search: {
+    paddingHorizontal: dgl * 0.008,
+    paddingVertical: dgl * 0.020,
   }
 })

@@ -212,3 +212,83 @@ export const NotificationIcon = ({
     />
   </Svg>
 );
+// Pin Icon
+export const PinIcon = ({
+  width = 14,
+  height = 14,
+  iconColor = '#FFC107',
+}: IconProps = {}) => (
+  <Svg width={width} height={height} viewBox="0 0 14 14" fill="none">
+    <Path
+      d="M11.6668 5.83333C11.6668 9.33333 7.00016 12.8333 7.00016 12.8333C7.00016 12.8333 2.3335 9.33333 2.3335 5.83333C2.3335 4.59565 2.82516 3.40867 3.70033 2.5335C4.5755 1.65833 5.76249 1.16666 7.00016 1.16666C8.23784 1.16666 9.42482 1.65833 10.3 2.5335C11.1752 3.40867 11.6668 4.59565 11.6668 5.83333Z"
+      stroke={iconColor}
+      strokeWidth={1.16667}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path
+      d="M8.75 5.83334C8.75 6.79983 7.9665 7.58334 7 7.58334C6.0335 7.58334 5.25 6.79983 5.25 5.83334C5.25 4.86684 6.0335 4.08334 7 4.08334C7.9665 4.08334 8.75 4.86684 8.75 5.83334Z"
+      stroke={iconColor}
+      strokeWidth={1.16667}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);
+
+// Chevron Down Icon
+export const ChevronDownIcon = ({
+  width = 14,
+  height = 14,
+  iconColor = '#B9C4DD',
+}: IconProps = {}) => (
+  <Svg width={width} height={height} viewBox="0 0 14 14" fill="none">
+    <Path
+      d="M3.5 5.25L7 8.75L10.5 5.25"
+      stroke={iconColor}
+      strokeWidth={1.16667}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);
+// Search Icon
+export const SearchIcon = ({
+  width = 18,
+  height = 18,
+  iconColor = '#6B7591',
+}: IconProps = {}) => (
+  <Svg width={width} height={height} viewBox="0 0 18 18" fill="none">
+    <Path
+      d="M14.25 8.25C14.25 11.5637 11.5637 14.25 8.25 14.25C4.93629 14.25 2.25 11.5637 2.25 8.25C2.25 4.93629 4.93629 2.25 8.25 2.25C11.5637 2.25 14.25 4.93629 14.25 8.25Z"
+      stroke={iconColor}
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Path
+      d="M15.7499 15.75L12.5249 12.525"
+      stroke={iconColor}
+      strokeWidth={1.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </Svg>
+);
+export const FilterIcon = ({
+  width = 22,
+  height = 22,
+  iconColor = '#14213D',
+}: IconProps) => (
+  <Svg width={width} height={height} viewBox="0 0 24 24" fill="none">
+    <Path
+      d="M4 8H11M16 8H20M4 16H8M13 16H20"
+      stroke={iconColor}
+      strokeWidth={1.75}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <Circle cx={13.5} cy={8} r={2.5} stroke={iconColor} strokeWidth={1.75} />
+    <Circle cx={10.5} cy={16} r={2.5} stroke={iconColor} strokeWidth={1.75} />
+  </Svg>
+);

@@ -44,6 +44,6 @@ export default AppText
 const styles = StyleSheet.create({
     title: { fontSize: 22, lineHeight: 28, fontFamily: Fonts.InterSemiBold, includeFontPadding: false },
     subtitle: { fontSize: 13, lineHeight: 16, fontFamily: Fonts.InterRegular, includeFontPadding: false },
-    body: { fontSize: 13, lineHeight: 16, fontFamily: Fonts.InterRegular, includeFontPadding: false },
+    body: { fontSize: 13, lineHeight: 16, fontFamily: Fonts.InterMedium, includeFontPadding: false },
     caption: { fontSize: 12, lineHeight: 15, fontFamily: Fonts.InterRegular, includeFontPadding: false },
 })
