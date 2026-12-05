@@ -42,7 +42,7 @@ const styles = StyleSheet.create({
     height: 54,
     paddingLeft: 18,
     paddingRight: 7,
-     borderRadius: dgl * 0.018,
+    borderRadius: dgl * 0.018,
     backgroundColor: Colors.white,
   },
   input: {

@@ -8,7 +8,6 @@ import SafeArea from '../../components/safeArea/SafeArea'
 import Round from '../../components/round/Round'
 import { NotificationIcon } from '../../asset/svg/Svg'
 import Chiper from '../../components/chiper/Chiper'
-import TextInputBox from '../../components/textinput/TextInputBox'
 import Search from '../../components/search/Search'
 
 
@@ -31,7 +30,7 @@ const Home = () => {
           </View>
         </View>
 
-        <View style={{paddingTop: dgl * 0.009}}>
+        <View style={{ paddingTop: dgl * 0.009 }}>
           <Chiper
             LocationIcon
             DownIcon
@@ -43,7 +42,7 @@ const Home = () => {
         </View>
 
         <View style={styles.search}>
-        <Search/>
+          <Search />
         </View>
 
 

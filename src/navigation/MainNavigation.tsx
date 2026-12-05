@@ -12,7 +12,9 @@ import Booking from "../screen/booking/Booking";
 import Chat from "../screen/chat/Chat";
 import More from "../screen/more/More";
 import { Colors } from "../contants/Color";
-import { dgl } from "../utils/Responsive";
+import { dgl, wp } from "../utils/Responsive";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { Fonts } from "../asset/fonts";
 
 const Stack = createNativeStackNavigator();
 const Tab = createBottomTabNavigator()
@@ -64,12 +66,23 @@ const TABS = [
 ];
 
 const MainTabs = () => {
+    const BAR_WIDTH = wp * 0.97
+    const insets = useSafeAreaInsets()
+
     return (
         <Tab.Navigator screenOptions={{
             headerShown: false, animation: 'none',
             tabBarActiveTintColor: Colors.yellow,
             tabBarInactiveTintColor: Colors.lightBlue,
-            tabBarStyle: styles.tabBar,
+            tabBarStyle: [
+                styles.tabBar,
+                {
+                    bottom: insets.bottom + 16,
+                    left: 0,
+                    right: 0,
+                    marginHorizontal: (wp - BAR_WIDTH) / 2,
+                },
+            ],
             tabBarItemStyle: styles.tabItem,
             tabBarLabelStyle: styles.tabLabel,
             tabBarHideOnKeyboard: true,
@@ -104,9 +117,6 @@ export default function MainNavigator() {
 const styles = StyleSheet.create({
     tabBar: {
         position: "absolute",
-        left: 16,
-        right: 16,
-        bottom: 55,
         height: 64,
         borderRadius: 32,
         backgroundColor: "#1C1C1E",
@@ -126,6 +136,6 @@ const styles = StyleSheet.create({
     tabLabel: {
         fontSize: 11,
         fontWeight: "600",
-        top: 4
+        fontFamily: Fonts.InterSemiBold
     },
 });
