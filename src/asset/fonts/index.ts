@@ -6,3 +6,12 @@ export const Fonts = {
 } as const
 
 export type FontName = keyof typeof Fonts
+
+export const FontWeights = {
+    400: Fonts.InterRegular,
+    500: Fonts.InterMedium,
+    600: Fonts.InterSemiBold,
+    700: Fonts.InterBold,
+} as const
+
+export type FontWeight = keyof typeof FontWeights

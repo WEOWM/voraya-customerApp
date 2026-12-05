@@ -9,7 +9,8 @@
     "start": "react-native start",
     "test": "jest",
     "clear": "cd android && gradlew clean && cd ..",
-    "apk": "cd android && gradlew assembleRelease && cd .."
+    "apk": "cd android && gradlew assembleRelease && cd ..",
+    "start:reset": "react-native start --reset-cache"
   },
   "dependencies": {
     "@react-native/new-app-screen": "0.88.1",

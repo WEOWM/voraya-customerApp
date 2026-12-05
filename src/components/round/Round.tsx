@@ -1,4 +1,4 @@
-import { StyleProp, StyleSheet, View, ViewStyle } from 'react-native'
+import { StyleProp, StyleSheet, TouchableOpacity, View, ViewStyle } from 'react-native'
 import React from 'react'
 import { dgl } from '../../utils/Responsive'
 import { Colors } from '../../contants/Color'
@@ -12,7 +12,7 @@ interface RoundProps {
 
 const Round = ({ children, size = 5, color = Colors.darkBlue, style }: RoundProps) => {
   return (
-    <View
+    <TouchableOpacity
       style={[
         styles.round,
       {
@@ -27,7 +27,7 @@ const Round = ({ children, size = 5, color = Colors.darkBlue, style }: RoundProp
       ]}
     >
       {children}
-    </View>
+    </TouchableOpacity>
   )
 }
 
