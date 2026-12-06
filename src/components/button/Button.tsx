@@ -79,6 +79,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  text: { fontSize: 15, lineHeight: 20 },
-  icon: { marginLeft: 10 },
+  text: {
+    fontSize: 15,
+    lineHeight: 20
+  },
+  icon: {
+    marginLeft: 10
+  },
 })

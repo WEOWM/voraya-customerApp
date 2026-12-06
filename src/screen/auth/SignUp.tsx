@@ -65,7 +65,7 @@ const SignUp = ({ navigation }: any) => {
   }
 
   return (
-    <SafeArea backgroundColor="#FFFFFF" edges={[]}>
+    <SafeArea backgroundColor={Colors.white} edges={[]}>
       <StatusBar barStyle="light-content" />
       <KeyboardAvoidingView
         style={{ flex: 1 }}

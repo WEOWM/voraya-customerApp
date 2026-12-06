@@ -1,13 +1,13 @@
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { createDrawerNavigator } from "@react-navigation/drawer";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { StyleSheet } from "react-native";
 
 
 import { CalendarIcon, GridIcon, HomeIcon, MessageIcon, ProfileIcon } from "../asset/svg/Svg";
 import { Colors } from "../contants/Color";
 import { wp } from "../utils/Responsive";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Fonts } from "../asset/fonts";
 
 
