@@ -16,6 +16,8 @@ import SafeArea from '../../components/safeArea/SafeArea'
 import Button from '../../components/button/Button'
 import { HomeIcon } from '../../asset/svg/Svg'
 import TextInputBox from '../../components/textinput/TextInputBox'
+import { dgl } from '../../utils/Responsive'
+import validatePhone from '../helpers/validation/validatePhone'
 
 const LABEL = '#4A5578'
 const TEXT = '#14213D'
@@ -23,14 +25,21 @@ const TEXT = '#14213D'
 const Login = ({ navigation }: any) => {
     const insets = useSafeAreaInsets()
     const [phone, setPhone] = useState('')
+    const [isPhoneValid, setIsPhoneValid] = useState<boolean>(false);
 
-    // formats 9876543210 -> 98765 43210
     const onPhoneChange = (text: string) => {
-        const d = text.replace(/\D/g, '').slice(0, 10)
-        setPhone(d.length > 5 ? `${d.slice(0, 5)} ${d.slice(5)}` : d)
-    }
+        const number = text.replace(/\D/g, '').slice(0, 10);
 
-    const canContinue = phone.replace(/\s/g, '').length === 10
+        setPhone(number);
+
+        if (number.length === 10) {
+            setIsPhoneValid(validatePhone(number));
+        } else {
+            setIsPhoneValid(false);
+        }
+    };
+
+    const canContinue = isPhoneValid;
 
     const onSendOtp = () => {
         // TODO: call your send OTP API, then navigate to the OTP screen
@@ -121,9 +130,9 @@ const styles = StyleSheet.create({
         justifyContent: 'space-between',
     },
     header: {
-        paddingHorizontal: 24,
+        paddingHorizontal: dgl * 0.024,
         paddingBottom: 32,
-        minHeight: 250,
+        minHeight: 260,
         justifyContent: 'flex-end',
         borderBottomLeftRadius: 32,
         borderBottomRightRadius: 32,
